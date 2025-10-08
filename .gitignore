@@ -1,0 +1,67 @@
+# Assembly Annotation Course - Git Ignore File
+
+# Large data files and results directories
+data/
+*_results/
+logs/
+*.fasta
+*.fa
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# BUSCO datasets
+busco_datasets/
+
+# Cache and temporary files
+cache/
+tmp/
+temp/
+
+# Large assembly files
+*.Trinity.fasta*
+*.gene_trans_map
+
+# Container cache
+*.sif
+apptainer_cache/
+singularity_cache/
+
+# Log files (individual)
+*.out
+*.err
+*.log
+
+# SLURM job files
+slurm-*.out
+slurm-*.err
+
+# Editor and system files
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# R files
+.Rhistory
+.RData
+.Ruserdata
+
+# Keep important files (override above patterns)
+!README.md
+!scripts/
+!*.sh
+!*.slurm
+!*.py
+!*.R
+
+# Keep example or small reference files if any
+!example_data/
+!reference_files/
